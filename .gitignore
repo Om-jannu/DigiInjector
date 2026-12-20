@@ -6,3 +6,9 @@ next-env.d.ts
 .DS_Store
 .env*
 *.log
+
+# Internal task notes, design review history, screenshots
+.agents/
+
+# Promo video project (renders, HyperFrames source, review snapshots)
+media/
